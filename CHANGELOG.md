@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Security
+- Update Phoenix to 1.8.18, Phoenix LiveView to 1.2.16, DBConnection to 2.10.3, Idna to 8.0.0, YamlElixir to 2.13.0, ExAws to 2.8.2, and ExAws.S3 to 2.6.1 across the library and standalone dashboard to clear the dependency vulnerability scan (EEF-CVE-2026-128361, EEF-CVE-2026-129344, EEF-CVE-2026-133555, EEF-CVE-2026-126334, EEF-CVE-2026-117678, EEF-CVE-2026-140436).
+
+### Changed
+- Require Mint 1.12 and update Chart.js to 4.6.2.
+- Rebuild the bundled `priv/static/app.js` against the updated Chart.js, Phoenix, and Phoenix LiveView clients.
+- Update ReqLLM to 1.31.0, llm_db to 2026.11.6, Postgrex, Bandit, ExDoc, lazy_html, NimbleCSV, Decimal, and Hpax in the dependency locks.
+
 ## [0.8.8] - 2026-11-17
 
 ### Security
