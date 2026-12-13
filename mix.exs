@@ -120,7 +120,7 @@ defmodule Aludel.MixProject do
        depth: 1,
        only: [:dev, :test]},
       {:req, "~> 0.5"},
-      {:mint, "~> 1.11.0"},
+      {:mint, "~> 1.12"},
       {:erlexec, "~> 2.4"},
       {:req_llm, "~> 1.29"},
       {:nimble_csv, "~> 1.2"},
